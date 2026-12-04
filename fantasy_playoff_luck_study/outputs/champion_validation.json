@@ -1,0 +1,27 @@
+{
+  "panel_leagues": 3641,
+  "retained_leagues": 3400,
+  "excluded_leagues": 241,
+  "exclusion_reasons": {
+    "no_or_empty_bracket": 234,
+    "title_winners_0": 7
+  },
+  "crosscheck_leagues": 2470,
+  "crosscheck_agree": 2470,
+  "crosscheck_agreement_pct": 100.0,
+  "gate_98_pass": true,
+  "field_size_matches_settings_pct": 99.97,
+  "field_size_counts": {
+    "4": 61,
+    "5": 1,
+    "6": 3010,
+    "7": 97,
+    "8": 231
+  },
+  "bye_counts": {
+    "0": 292,
+    "1": 97,
+    "2": 3010,
+    "3": 1
+  }
+}

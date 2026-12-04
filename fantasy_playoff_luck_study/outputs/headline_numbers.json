@@ -1,0 +1,446 @@
+{
+  "sample": {
+    "leagues": 3400,
+    "team_seasons": 40800,
+    "seasons": [
+      2018,
+      2025
+    ],
+    "leagues_by_season": {
+      "2018": 9,
+      "2019": 119,
+      "2020": 339,
+      "2021": 463,
+      "2022": 482,
+      "2023": 566,
+      "2024": 722,
+      "2025": 700
+    },
+    "field_size_counts": {
+      "4": 61,
+      "5": 1,
+      "6": 3010,
+      "7": 97,
+      "8": 231
+    },
+    "settings_source_counts": {
+      "era_default": 2470,
+      "historic_user_leagues_cache": 930
+    },
+    "bye_counts": {
+      "0": 292,
+      "1": 97,
+      "2": 3010,
+      "3": 1
+    },
+    "top_scorer_tie_leagues": 3
+  },
+  "q1_top_scorer": {
+    "group": "ALL",
+    "leagues": 3400,
+    "top_scorer_titles": 997.3,
+    "rate": 0.29333333333333333,
+    "ci_lo": 0.2782694507307276,
+    "ci_hi": 0.3088637068952521,
+    "base_1_12": 0.08333333333333333,
+    "base_1_field": 0.1646614145658263,
+    "lift_vs_1_12": 3.52,
+    "made_playoffs": 0.9823529411764705
+  },
+  "q1_modal_group": {
+    "group": "modal field=6 era_default",
+    "leagues": 2152,
+    "top_scorer_titles": 623.1,
+    "rate": 0.2895368649318463,
+    "ci_lo": 0.2707625661272767,
+    "ci_hi": 0.30906123292487375,
+    "base_1_12": 0.08333333333333333,
+    "base_1_field": 0.16666666666666666,
+    "lift_vs_1_12": 3.474442379182156,
+    "made_playoffs": 0.9807156133828996
+  },
+  "q1_strata": [
+    {
+      "group": "ALL",
+      "leagues": 3400,
+      "top_scorer_titles": 997.3,
+      "rate": 0.29333333333333333,
+      "ci_lo": 0.2782694507307276,
+      "ci_hi": 0.3088637068952521,
+      "base_1_12": 0.08333333333333333,
+      "base_1_field": 0.1646614145658263,
+      "lift_vs_1_12": 3.52,
+      "made_playoffs": 0.9823529411764705
+    },
+    {
+      "group": "field=4",
+      "leagues": 61,
+      "top_scorer_titles": 16.0,
+      "rate": 0.26229508196721313,
+      "ci_lo": 0.16838645195913182,
+      "ci_hi": 0.38436980328441556,
+      "base_1_12": 0.08333333333333333,
+      "base_1_field": 0.25,
+      "lift_vs_1_12": 3.1475409836065578,
+      "made_playoffs": 0.9180327868852459
+    },
+    {
+      "group": "field=6",
+      "leagues": 3010,
+      "top_scorer_titles": 903.2,
+      "rate": 0.30005537098560353,
+      "ci_lo": 0.2839465468209068,
+      "ci_hi": 0.3166739148959045,
+      "base_1_12": 0.08333333333333333,
+      "base_1_field": 0.16666666666666669,
+      "lift_vs_1_12": 3.6006644518272424,
+      "made_playoffs": 0.9827242524916944
+    },
+    {
+      "group": "field=8",
+      "leagues": 231,
+      "top_scorer_titles": 49.0,
+      "rate": 0.21212121212121213,
+      "ci_lo": 0.16433218056897225,
+      "ci_hi": 0.2693286359132865,
+      "base_1_12": 0.08333333333333333,
+      "base_1_field": 0.125,
+      "lift_vs_1_12": 2.545454545454546,
+      "made_playoffs": 0.9913419913419913
+    },
+    {
+      "group": "field=other",
+      "leagues": 98,
+      "top_scorer_titles": 29.2,
+      "rate": 0.2976190476190476,
+      "ci_lo": 0.2161261466569611,
+      "ci_hi": 0.394380103572153,
+      "base_1_12": 0.08333333333333333,
+      "base_1_field": 0.14344023323615157,
+      "lift_vs_1_12": 3.5714285714285716,
+      "made_playoffs": 0.9897959183673469
+    },
+    {
+      "group": "settings=era_default",
+      "leagues": 2470,
+      "top_scorer_titles": 701.2,
+      "rate": 0.2839068825910931,
+      "ci_lo": 0.2664711070190883,
+      "ci_hi": 0.3020137951670499,
+      "base_1_12": 0.08333333333333333,
+      "base_1_field": 0.1642606516290727,
+      "lift_vs_1_12": 3.406882591093117,
+      "made_playoffs": 0.9811740890688259
+    },
+    {
+      "group": "settings=historic_user_leagues_cache",
+      "leagues": 930,
+      "top_scorer_titles": 296.1,
+      "rate": 0.3183691756272401,
+      "ci_lo": 0.28922846574603805,
+      "ci_hi": 0.3490042566628444,
+      "base_1_12": 0.08333333333333333,
+      "base_1_field": 0.16572580645161292,
+      "lift_vs_1_12": 3.820430107526881,
+      "made_playoffs": 0.9854838709677419
+    },
+    {
+      "group": "era_default & field=4",
+      "leagues": 44,
+      "top_scorer_titles": 13.0,
+      "rate": 0.29545454545454547,
+      "ci_lo": 0.18155360887243294,
+      "ci_hi": 0.44220479385657274,
+      "base_1_12": 0.08333333333333333,
+      "base_1_field": 0.25,
+      "lift_vs_1_12": 3.545454545454546,
+      "made_playoffs": 0.9545454545454546
+    },
+    {
+      "group": "era_default & field=6",
+      "leagues": 2152,
+      "top_scorer_titles": 623.1,
+      "rate": 0.2895368649318463,
+      "ci_lo": 0.2707625661272767,
+      "ci_hi": 0.30906123292487375,
+      "base_1_12": 0.08333333333333333,
+      "base_1_field": 0.16666666666666666,
+      "lift_vs_1_12": 3.474442379182156,
+      "made_playoffs": 0.9807156133828996
+    },
+    {
+      "group": "era_default & field=8",
+      "leagues": 176,
+      "top_scorer_titles": 36.0,
+      "rate": 0.20454545454545456,
+      "ci_lo": 0.1515657672943556,
+      "ci_hi": 0.2701475626582249,
+      "base_1_12": 0.08333333333333333,
+      "base_1_field": 0.125,
+      "lift_vs_1_12": 2.454545454545455,
+      "made_playoffs": 0.9886363636363636
+    },
+    {
+      "group": "era_default & field=other",
+      "leagues": 98,
+      "top_scorer_titles": 29.2,
+      "rate": 0.2976190476190476,
+      "ci_lo": 0.2161261466569611,
+      "ci_hi": 0.394380103572153,
+      "base_1_12": 0.08333333333333333,
+      "base_1_field": 0.14344023323615157,
+      "lift_vs_1_12": 3.5714285714285716,
+      "made_playoffs": 0.9897959183673469
+    }
+  ],
+  "q2_by_points_rank": [
+    {
+      "points_rank": 1,
+      "titles": 1000,
+      "share": 0.29411764705882354,
+      "ci_lo": 0.2790409611280692,
+      "ci_hi": 0.30965905358471896,
+      "made_playoffs": 0.9792821709950394
+    },
+    {
+      "points_rank": 2,
+      "titles": 680,
+      "share": 0.2,
+      "ci_lo": 0.18689641776073093,
+      "ci_hi": 0.213780746535046,
+      "made_playoffs": 0.9505591524426134
+    },
+    {
+      "points_rank": 3,
+      "titles": 527,
+      "share": 0.155,
+      "ci_lo": 0.14322503918367635,
+      "ci_hi": 0.1675536997564671,
+      "made_playoffs": 0.9048881036513545
+    },
+    {
+      "points_rank": 4,
+      "titles": 399,
+      "share": 0.11735294117647059,
+      "ci_lo": 0.10696403150914104,
+      "ci_hi": 0.1286055672641979,
+      "made_playoffs": 0.8428024727700912
+    },
+    {
+      "points_rank": 5,
+      "titles": 277,
+      "share": 0.08147058823529411,
+      "ci_lo": 0.07274075207523344,
+      "ci_hi": 0.09114513497661997,
+      "made_playoffs": 0.7502941176470588
+    },
+    {
+      "points_rank": 6,
+      "titles": 214,
+      "share": 0.06294117647058824,
+      "ci_lo": 0.05526082230476715,
+      "ci_hi": 0.07160806607123721,
+      "made_playoffs": 0.622791519434629
+    },
+    {
+      "points_rank": 7,
+      "titles": 140,
+      "share": 0.041176470588235294,
+      "ci_lo": 0.03499903112031096,
+      "ci_hi": 0.04838957309675954,
+      "made_playoffs": 0.44552129221732745
+    },
+    {
+      "points_rank": 8,
+      "titles": 87,
+      "share": 0.025588235294117648,
+      "ci_lo": 0.020791982713769343,
+      "ci_hi": 0.03145533690298369,
+      "made_playoffs": 0.2890394814378315
+    },
+    {
+      "points_rank": 9,
+      "titles": 44,
+      "share": 0.012941176470588235,
+      "ci_lo": 0.009654383964386183,
+      "ci_hi": 0.017327365127580964,
+      "made_playoffs": 0.17486017073888727
+    },
+    {
+      "points_rank": 10,
+      "titles": 20,
+      "share": 0.0058823529411764705,
+      "ci_lo": 0.003811176955065692,
+      "ci_hi": 0.009068858355625618,
+      "made_playoffs": 0.09628975265017668
+    },
+    {
+      "points_rank": 11,
+      "titles": 10,
+      "share": 0.0029411764705882353,
+      "ci_lo": 0.0015983820070532826,
+      "ci_hi": 0.005405939228106427,
+      "made_playoffs": 0.05092728878422137
+    },
+    {
+      "points_rank": 12,
+      "titles": 2,
+      "share": 0.000588235294117647,
+      "ci_lo": 0.00016132678218734145,
+      "ci_hi": 0.0021424231925470877,
+      "made_playoffs": 0.016485133941713276
+    }
+  ],
+  "q3_seed_vs_scorer": {
+    "leagues": 3400,
+    "top_scorer_rate": 0.29333333333333333,
+    "top_scorer_ci": [
+      0.2782694507307276,
+      0.3088637068952521
+    ],
+    "top_seed_rate": 0.28647058823529414,
+    "top_seed_ci": [
+      0.2715210807837111,
+      0.30190207733269486
+    ],
+    "diff_scorer_minus_seed": 0.006862745098039216,
+    "diff_ci": [
+      -0.008529392614048607,
+      0.02225488281012704
+    ],
+    "same_team_share": 0.576764705882353,
+    "leagues_different": 1439,
+    "differ_scorer_rate": 0.25573314801945796,
+    "differ_seed_rate": 0.23905489923558026,
+    "seed_with_bye_rate": null
+  },
+  "q4_twist": {
+    "below_median_pts": {
+      "label": "Below-median points (rank 7-12)",
+      "champions": 303,
+      "n": 3400,
+      "share": 0.08911764705882352,
+      "ci_lo": 0.07999854823794153,
+      "ci_hi": 0.09916419541029405
+    },
+    "losing": {
+      "label": "Losing regular-season record",
+      "champions": 45,
+      "n": 3400,
+      "share": 0.013235294117647059,
+      "ci_lo": 0.009906316616921002,
+      "ci_hi": 0.017663003882599306
+    },
+    "either": {
+      "label": "Either",
+      "champions": 333,
+      "n": 3400,
+      "share": 0.09794117647058824,
+      "ci_lo": 0.0883990996961522,
+      "ci_hi": 0.1083907861786782
+    },
+    "top3_pts": {
+      "label": "Top-3 points (context)",
+      "champions": 2207,
+      "n": 3400,
+      "share": 0.6491176470588236,
+      "ci_lo": 0.6329155025455954,
+      "ci_hi": 0.6649832010838569
+    }
+  },
+  "q4_context": {
+    "playoff_teams_below_median_pts": 0.17508158955653677,
+    "playoff_teams_losing_record": 0.030812056056824726,
+    "champion_median_points_rank": 3.0
+  },
+  "q5_by_season": [
+    {
+      "season": 2018,
+      "leagues": 9,
+      "top_scorer_title_pct": 22.22222222222222,
+      "ci_lo": 6.32237623122272,
+      "ci_hi": 54.74166563271946,
+      "top_seed_title_pct": 22.22222222222222,
+      "champ_median_pts_rank": 3.0,
+      "champ_below_median_pct": 0.0,
+      "small_n": true
+    },
+    {
+      "season": 2019,
+      "leagues": 119,
+      "top_scorer_title_pct": 33.61344537815126,
+      "ci_lo": 25.75647533744133,
+      "ci_hi": 42.495322099257635,
+      "top_seed_title_pct": 32.773109243697476,
+      "champ_median_pts_rank": 2.0,
+      "champ_below_median_pct": 7.563025210084033,
+      "small_n": false
+    },
+    {
+      "season": 2020,
+      "leagues": 339,
+      "top_scorer_title_pct": 33.333333333333336,
+      "ci_lo": 28.526563967353745,
+      "ci_hi": 38.5136085204657,
+      "top_seed_title_pct": 29.793510324483776,
+      "champ_median_pts_rank": 2.0,
+      "champ_below_median_pct": 7.374631268436578,
+      "small_n": false
+    },
+    {
+      "season": 2021,
+      "leagues": 463,
+      "top_scorer_title_pct": 30.471562275017998,
+      "ci_lo": 26.453751553647255,
+      "ci_hi": 34.81076871761106,
+      "top_seed_title_pct": 29.15766738660907,
+      "champ_median_pts_rank": 2.0,
+      "champ_below_median_pct": 7.775377969762419,
+      "small_n": false
+    },
+    {
+      "season": 2022,
+      "leagues": 482,
+      "top_scorer_title_pct": 25.103734439834025,
+      "ci_lo": 21.43982769530146,
+      "ci_hi": 29.161355900339593,
+      "top_seed_title_pct": 24.688796680497926,
+      "champ_median_pts_rank": 3.0,
+      "champ_below_median_pct": 11.825726141078837,
+      "small_n": false
+    },
+    {
+      "season": 2023,
+      "leagues": 566,
+      "top_scorer_title_pct": 29.50530035335689,
+      "ci_lo": 25.896302095531283,
+      "ci_hi": 33.390629571093264,
+      "top_seed_title_pct": 26.85512367491166,
+      "champ_median_pts_rank": 2.0,
+      "champ_below_median_pct": 9.187279151943462,
+      "small_n": false
+    },
+    {
+      "season": 2024,
+      "leagues": 722,
+      "top_scorer_title_pct": 31.75207756232687,
+      "ci_lo": 28.460664111594664,
+      "ci_hi": 35.23664946205557,
+      "top_seed_title_pct": 31.024930747922436,
+      "champ_median_pts_rank": 2.0,
+      "champ_below_median_pct": 7.202216066481995,
+      "small_n": false
+    },
+    {
+      "season": 2025,
+      "leagues": 700,
+      "top_scorer_title_pct": 26.285714285714285,
+      "ci_lo": 23.160544798938865,
+      "ci_hi": 29.669751108549413,
+      "top_seed_title_pct": 28.857142857142858,
+      "champ_median_pts_rank": 3.0,
+      "champ_below_median_pct": 10.285714285714285,
+      "small_n": false
+    }
+  ]
+}
